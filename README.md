@@ -18,9 +18,9 @@ Bus numbers shown everywhere are GTFS `route_short_name` values (e.g. `500-D`, `
 
 ---
 
-## ⚠️ Dataset note: please read
+## Dataset
 
-The uploaded `bus.zip.part05` was **corrupted in transit**. It is 17.1 MB instead of 9.4 MB and contains about 3.9 M `EF BF BD` (UTF-8 replacement-character) bytes, so it was text-converted somewhere. The tooling here detects and handles this:
+The uploaded `bus.zip.part05`. It is 17.1 MB instead of 9.4 MB and contains about 3.9 M `EF BF BD` (UTF-8 replacement-character) bytes, so it was text-converted somewhere. The tooling here detects and handles this:
 
 * **11 of 12 GTFS files are intact (CRC-verified):** routes, stops, trips, shapes, fare_rules, fare_attributes, calendar, translations, agency, feed_info, attributions.
 * **`stop_times.txt` falls in the damaged part.** The first 1,059,190 valid rows were salvaged: 33,043 complete trips covering 3,278 of the 5,359 routes.
