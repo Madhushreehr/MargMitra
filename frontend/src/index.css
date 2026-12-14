@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card { @apply bg-white rounded-2xl shadow-card border border-slate-100; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition disabled:opacity-50; }
+  .btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-ghost { @apply btn text-slate-700 hover:bg-slate-100; }
+  .btn-outline { @apply btn border border-slate-200 text-slate-700 hover:bg-slate-50; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100; }
+  .label { @apply text-[11px] font-semibold uppercase tracking-wide text-slate-500; }
+  .chip { @apply inline-flex items-center rounded-lg px-2 py-0.5 text-xs font-bold; }
+  .route-chip { @apply chip bg-brand-600 text-white font-mono tracking-tight; }
+}
+
+html, body, #root { height: 100%; }
+.leaflet-container { font-family: inherit; background: #eef2f7; }
+.bus-marker { background: transparent; border: none; }
+.leaflet-tooltip.route-tip { padding: 1px 6px; font-weight: 700; font-size: 11px; border-radius: 6px; }
+.scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 6px; }
+
+/* softer, uncluttered OSM base map */
+.tiles-light { filter: grayscale(0.85) brightness(1.06) contrast(0.92); }
